@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VEHICLE NUMBER PLATE EXTRACTION WITH OCR", "VEHICLE NUMBER PLATE EXTRACTION WITH OCR.csproj", "{59717A62-027D-462D-90CD-466392D776B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59717A62-027D-462D-90CD-466392D776B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59717A62-027D-462D-90CD-466392D776B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59717A62-027D-462D-90CD-466392D776B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59717A62-027D-462D-90CD-466392D776B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AA60EC00-8EFB-4E5B-ABEF-0C034021D4A3}
+	EndGlobalSection
+EndGlobal
